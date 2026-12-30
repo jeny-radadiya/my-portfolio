@@ -2,8 +2,8 @@ vCard - Personal Portfolio
 
 # sidebar
 
-alt = Richard hanrick
-Richard hanrick
+alt = Jeny Radadiya
+Jeny Radadiya
 Web developer
 
 Show Contacts
