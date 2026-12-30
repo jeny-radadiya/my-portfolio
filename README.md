@@ -1,44 +1,19 @@
-# vCard - Personal portfolio
+# Personal Portfolio
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+Welcome to my personal portfolio repository.
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+This website serves as a central space to showcase my academic background, research interests, thesis work, projects, technical skills and professional development.
 
-## Demo
+It is intended to provide an overview of my acadmeic journey, research activities and selected work.
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+# Website
 
-## Prerequisites
+Live Portfolio: [Jeny Radadiya Portfolio](https://jeny-radadiya.github.io/my-portfolio/)
 
-Before you begin, ensure you have met the following requirements:
+# Credits and Copyright
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+This portfolio website is built using the open-source [vCard Personal Portfolio](https://github.com/codewithsadee/vcard-personal-portfolio) template created by codewithsadee.
 
-## Installing vCard
+The original template is distributed under the MIT License. The original copyright and licence notices are retained in accordance with its terms.
 
-To install **vCard**, follow these steps:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-## Contact
-
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
+The content, personal information, research materials and portfolio customisations presented on this website are my own unless otherwise stated.
