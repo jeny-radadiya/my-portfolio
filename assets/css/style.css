@@ -728,6 +728,15 @@ main {
   margin-bottom: 10px;
 }
 
+/*-----------------------------------*\
+  #PUBLICATIONS
+\*-----------------------------------*/
+
+.publications-list li {
+  list-style: disc;
+  color: var(--light-gray)
+;}
+
 
 /*-----------------------------------*\
   #RESUME

@@ -43,9 +43,14 @@ const filterFunc = function (selectedValue) {
 
   for (let i = 0; i < filterItems.length; i++) {
 
+    // Get all categories assigned to this project
+    const projectCategories = filterItems[i].dataset.category
+                              .split(",")
+                              .map(category => category.trim());
+
     if (selectedValue === "all") {
       filterItems[i].classList.add("active");
-    } else if (selectedValue === filterItems[i].dataset.category) {
+    } else if (projectCategories.include(selectValue)) {
       filterItems[i].classList.add("active");
     } else {
       filterItems[i].classList.remove("active");
